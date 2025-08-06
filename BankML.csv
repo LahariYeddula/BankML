@@ -1,0 +1,6 @@
+Customer_ID,Name,Gender,Age,Account_Type,Balance,Loan_Approved
+C001,John Doe,Male,35,Savings,2000,Yes
+C002,Jane Smith,Female,42,Current,5000,No
+C003,Tom Lee,Male,28,Savings,1500,Yes
+C004,Lisa Ray,Female,31,Current,3000,Yes
+
